@@ -11,7 +11,7 @@ GRAPHS = \
  commits-per-month \
  contributors-over-time \
  prs-merged-over-time \
- vulns-over-time
+ vulns-per-month
 
 .DELETE_ON_ERROR:
 .PHONY: all update clean FORCE
@@ -47,7 +47,7 @@ $(DDIR)/commits-over-time.csv $(DDIR)/commits-per-month.csv $(DDIR)/contributors
 $(DDIR)/prs-merged-over-time.csv: prs-merged-over-time.sh $(DDIR)/prs.jsonl
 	./$< $(DDIR)/prs.jsonl > $@
 
-$(DDIR)/vulns-over-time.csv: vulns-over-time.sh $(DDIR)/advisories.jsonl FORCE | $(CLONE)
+$(DDIR)/vulns-per-month.csv: vulns-per-month.sh $(DDIR)/advisories.jsonl FORCE | $(CLONE)
 	./$< $(DDIR)/advisories.jsonl $(CLONE) > $@
 
 $(GDIR)/%.svg: %.plot common.plot $(DDIR)/%.csv | $(GDIR)

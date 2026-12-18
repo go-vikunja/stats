@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# Cumulative vulnerabilities by the release that fixed them and the release
-# that introduced them: date;fixed;introduced
+# Vulnerabilities per month, by the release that fixed them and the release
+# that introduced them: month;fixed;introduced
 #
 # Only advisories that name a first affected version count as introduced.
 set -euo pipefail
@@ -10,7 +10,7 @@ git_dir=${2:?usage: $0 <advisories.jsonl> <git-dir>}
 
 git --git-dir="$git_dir" for-each-ref refs/tags --sort=creatordate \
     --format='%(refname:short) %(creatordate:short)' |
-  jq -rRn --slurpfile advisories "$advisories" --arg today "$(date +%F)" '
+  jq -rRn --slurpfile advisories "$advisories" '
     # "v0.13" and "0.13.0" name the same release
     def norm:
       ltrimstr("v") | split("-")
@@ -34,8 +34,9 @@ git --git-dir="$git_dir" for-each-ref refs/tags --sort=creatordate \
         }
     ] as $vulns
 
-    | ($vulns | map(.fixed, .introduced) + [$today] | map(select(. != null)) | unique)[] as $date
-    | [ $date,
-        ($vulns | map(select(.fixed <= $date)) | length),
-        ($vulns | map(select(.introduced != null and .introduced <= $date)) | length)
-      ] | join(";")'
+    | reduce $vulns[] as $vuln ({};
+        .[$vuln.fixed[0:7]].fixed += 1
+        | if $vuln.introduced then .[$vuln.introduced[0:7]].introduced += 1 else . end)
+    | to_entries | sort_by(.key)[]
+    | [.key + "-01", .value.fixed // 0, .value.introduced // 0]
+    | join(";")'
