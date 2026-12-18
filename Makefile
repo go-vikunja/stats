@@ -8,6 +8,7 @@ GDIR = svg
 
 GRAPHS = \
  commits-over-time \
+ commits-per-week \
  contributors-over-time \
  prs-merged-over-time \
  vulns-over-time
@@ -40,7 +41,7 @@ $(DDIR)/advisories.jsonl: | $(DDIR)
 	gh api --paginate 'repos/$(REPO)/security-advisories?state=published&per_page=100' --jq '.[] | {ghsa_id, published_at, withdrawn_at, vulnerabilities: [.vulnerabilities[] | {vulnerable_version_range, patched_versions}]}' > $@
 
 # The clone has no file make could compare against, so the git stats always rerun.
-$(DDIR)/commits-over-time.csv $(DDIR)/contributors-over-time.csv: $(DDIR)/%.csv: %.sh FORCE | $(DDIR) $(CLONE)
+$(DDIR)/commits-over-time.csv $(DDIR)/commits-per-week.csv $(DDIR)/contributors-over-time.csv: $(DDIR)/%.csv: %.sh FORCE | $(DDIR) $(CLONE)
 	./$< $(CLONE) > $@
 
 $(DDIR)/prs-merged-over-time.csv: prs-merged-over-time.sh $(DDIR)/prs.jsonl
