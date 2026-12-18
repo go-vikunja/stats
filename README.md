@@ -3,6 +3,15 @@
 Scripts that generate statistics about the [Vikunja](https://github.com/go-vikunja/vikunja)
 project and plot them as graphs, modelled after [curl's stats](https://github.com/curl/stats).
 
+## Graphs
+
+![Commits](svg/commits-over-time.svg)
+![Contributors](svg/contributors-over-time.svg)
+![Merged pull requests](svg/prs-merged-over-time.svg)
+![Fixed and introduced security vulnerabilities](svg/vulns-over-time.svg)
+
+A GitHub Actions workflow regenerates them on the 1st and 15th of each month.
+
 ## Usage
 
     make          # render all graphs into svg/
@@ -14,7 +23,7 @@ Both are cached in `tmp/` until the next `make update`.
 
 `devenv shell` provides gnuplot, jq, gh and make.
 
-## Graphs
+## How it works
 
 Each graph has a script that prints CSV and a gnuplot file of the same name
 that turns the CSV into an SVG:
