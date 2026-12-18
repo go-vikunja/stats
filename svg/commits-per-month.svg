@@ -106,7 +106,7 @@
 <g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
 </g>
 <g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
-	<path stroke='rgb(231, 231, 231)' class="gridline"  d='M201.48,281.26 L218.27,281.26 M404.17,281.26 L1684.93,281.26  '/></g>
+	<path stroke='rgb(231, 231, 231)' class="gridline"  d='M201.48,281.26 L218.27,281.26 M1075.77,281.26 L1684.93,281.26  '/></g>
 <g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
 	<path stroke='rgb(194, 194, 194)'  d='M201.48,281.26  '/>	<g transform="translate(184.69,289.06)" stroke="none" fill="rgb(102,102,102)" font-family="sans-serif" font-size="24.00"  text-anchor="end">
 		<text><tspan font-family="sans-serif" > 700</tspan></text>
@@ -1215,10 +1215,30 @@
 <g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
 </g>
 	</g>
+	<g id="gnuplot_plot_3" ><title>Linear trend: +32 commits per month, each year</title>
+<g fill="none" color="#FFFFFF" stroke="rgb( 37, 125, 224)" stroke-width="3.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="3.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 25,  25,  25)'  d='M276.22,957.18 L289.72,954.53 L303.68,951.80 L317.63,949.06 L331.14,946.42 L345.10,943.68 L358.60,941.03 L372.56,938.30
+		L386.52,935.57 L399.12,933.10 L413.08,930.36 L426.59,927.72 L440.54,924.98 L454.05,922.33 L468.01,919.60 L481.96,916.87
+		L495.47,914.22 L509.43,911.48 L522.93,908.84 L536.89,906.10 L550.84,903.37 L563.90,900.81 L577.86,898.08 L591.36,895.43
+		L605.32,892.70 L618.83,890.05 L632.78,887.32 L646.74,884.58 L660.25,881.93 L674.20,879.20 L687.71,876.55 L701.67,873.82
+		L715.62,871.08 L728.23,868.62 L742.19,865.88 L755.69,863.23 L769.65,860.50 L783.15,857.85 L797.11,855.12 L811.07,852.38
+		L824.57,849.74 L838.53,847.00 L852.04,844.36 L865.99,841.62 L879.95,838.89 L892.56,836.42 L906.51,833.68 L920.02,831.04
+		L933.98,828.30 L947.48,825.66 L961.44,822.92 L975.40,820.19 L988.90,817.54 L1002.86,814.81 L1016.36,812.16 L1030.32,809.43
+		L1044.28,806.69 L1056.88,804.22 L1070.84,801.49 L1084.35,798.84 L1098.30,796.11 L1111.81,793.46 L1125.77,790.73 L1139.72,787.99
+		L1153.23,785.35 L1167.19,782.61 L1180.69,779.96 L1194.65,777.23 L1208.61,774.50 L1221.66,771.94 L1235.62,769.20 L1249.12,766.56
+		L1263.08,763.82 L1276.59,761.18 L1290.54,758.44 L1304.50,755.71 L1318.01,753.06 L1331.96,750.33 L1345.47,747.68 L1359.43,744.95
+		L1373.38,742.21 L1385.99,739.74 L1399.95,737.01 L1413.45,734.36 L1427.41,731.63 L1440.91,728.98 L1454.87,726.25 L1468.83,723.51
+		L1482.33,720.86 L1496.29,718.13 L1509.80,715.48 L1523.75,712.75 L1537.71,710.02 L1550.32,707.55 L1564.27,704.81 L1577.78,702.16
+		L1591.74,699.43 L1605.24,696.78 L1619.20,694.05 L1633.16,691.31 L1646.66,688.67 L1660.62,685.93 L1674.12,683.29  '/></g>
+	</g>
 	<g stroke='none' shape-rendering='crispEdges'>
-		<polygon fill = '#FFFFFF' points = '218.27,291.61 404.17,291.61 404.17,198.01 218.27,198.01 '/>
+		<polygon fill = '#FFFFFF' points = '218.27,338.41 1075.77,338.41 1075.77,198.01 218.27,198.01 '/>
 	</g>
 	<g id="gnuplot_plot_1" ><title>Bots</title>
+<g fill="none" color="#FFFFFF" stroke="#FFFFFF" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
 <g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
 	<g transform="translate(303.43,229.21)" stroke="none" fill="rgb(102,102,102)" font-family="sans-serif" font-size="24.00"  text-anchor="start">
 		<text><tspan font-family="sans-serif" >Bots</tspan></text>
@@ -1246,7 +1266,18 @@
 <g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
 </g>
 	</g>
-<g fill="none" color="#FFFFFF" stroke="rgb( 37, 125, 224)" stroke-width="2.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g id="gnuplot_plot_3" ><title>Linear trend: +32 commits per month, each year</title>
+<g fill="none" color="#FFFFFF" stroke="rgb( 37, 125, 224)" stroke-width="3.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="3.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(303.43,322.81)" stroke="none" fill="rgb(102,102,102)" font-family="sans-serif" font-size="24.00"  text-anchor="start">
+		<text><tspan font-family="sans-serif" >Linear trend: +32 commits per month, each year</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="3.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 25,  25,  25)'  d='M235.06,315.01 L286.64,315.01  '/></g>
+	</g>
+<g fill="none" color="#FFFFFF" stroke="rgb( 25,  25,  25)" stroke-width="2.00" stroke-linecap="butt" stroke-linejoin="miter">
 </g>
 <g fill="none" color="black" stroke="currentColor" stroke-width="2.00" stroke-linecap="butt" stroke-linejoin="miter">
 </g>
