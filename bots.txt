@@ -1,0 +1,7 @@
+\[bot\]$
+^renovate$
+^drone$
+^tink$
+^tink bot$
+^copilot$
+^claude$
