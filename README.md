@@ -6,6 +6,7 @@ project and plot them as graphs, modelled after [curl's stats](https://github.co
 ## Graphs
 
 ![Commits](svg/commits-over-time.svg)
+![Commits per week](svg/commits-per-week.svg)
 ![Contributors](svg/contributors-over-time.svg)
 ![Merged pull requests](svg/prs-merged-over-time.svg)
 ![Fixed and introduced security vulnerabilities](svg/vulns-over-time.svg)
@@ -34,6 +35,7 @@ that turns the CSV into an SVG:
 | Graph | Source | Shows |
 |---|---|---|
 | `commits-over-time` | git | Total commits, split into people and bots |
+| `commits-per-week` | git | Commits per week, stacked into people and bots |
 | `contributors-over-time` | git | Distinct human commit authors, counted from their first commit |
 | `prs-merged-over-time` | GitHub | Pull requests merged per month, split into people, dependency bots and other bots |
 | `vulns-over-time` | GitHub, git tags | Vulnerabilities by the release that fixed them and the release that introduced them |
