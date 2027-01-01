@@ -6,7 +6,7 @@
 >
 
 <title>Gnuplot</title>
-<desc>Produced by GNUPLOT 6.0 patchlevel 6 </desc>
+<desc>Produced by GNUPLOT 6.0 patchlevel 2 </desc>
 
 <g id="gnuplot_canvas">
 
@@ -198,13 +198,13 @@
 		L1632.92,400.33 L1633.82,400.33 L1633.82,397.09 L1634.27,397.09 L1634.27,393.85 L1636.08,393.85 L1636.08,390.61 L1636.53,390.61
 		L1636.53,387.37 L1642.85,387.37 L1642.85,384.13 L1649.62,384.13 L1649.62,380.89 L1650.07,380.89 L1650.07,371.17 L1651.42,371.17
 		L1651.42,364.69 L1658.19,364.69 L1658.19,358.21 L1661.80,358.21 L1661.80,354.97 L1662.70,354.97 L1662.70,329.05 L1675.34,329.05
-		L1675.34,322.57 L1678.05,322.57 L1678.05,316.09  '/></g>
+		L1675.34,322.57 L1678.05,322.57 L1678.05,316.09 L1684.82,316.09  '/></g>
 	</g>
 	<g id="gnuplot_plot_2"  fill="none"><title>gnuplot_plot_2</title>
 <g fill="none" color="#FFFFFF" stroke="rgb( 37, 125, 224)" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
 </g>
 <g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
-	<g transform="translate(1678.05,323.89)" stroke="none" fill="rgb(25,25,25)" font-family="sans-serif" font-size="24.00"  text-anchor="start">
+	<g transform="translate(1684.82,323.89)" stroke="none" fill="rgb(25,25,25)" font-family="sans-serif" font-size="24.00"  text-anchor="start">
 		<text><tspan font-family="sans-serif" > 208</tspan></text>
 	</g>
 </g>
